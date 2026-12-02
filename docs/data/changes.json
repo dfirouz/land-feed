@@ -1,6 +1,24 @@
 [
  {
   "date": "2026-12-02",
+  "kind": "Price change",
+  "detail": "price: \u2014 \u2192 10000.0; sale_date: \u2014 \u2192 2027-01-19",
+  "id": "7490465b61f7",
+  "title": "Starting Bid",
+  "state": "IA",
+  "url": "https://realestatesales.gov/asset-details/?property_id=103"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "Removed",
+  "detail": "No longer listed",
+  "id": "74512251bb36",
+  "title": "West Broad Street Downtown Building",
+  "state": "NJ",
+  "url": "https://realestatesales.gov/asset-details/?property_id=43"
+ },
+ {
+  "date": "2026-12-02",
   "kind": "Updated",
   "detail": "stage: \u2014 \u2192 Now Bidding",
   "id": "cfe6e071af51",
