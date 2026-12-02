@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-02",
+  "kind": "Updated",
+  "detail": "stage: \u2014 \u2192 Now Bidding",
+  "id": "cfe6e071af51",
+  "title": "1270 Acres of Platte County Missouri Farmland",
+  "state": "MO",
+  "url": "https://realestatesales.gov/asset-details/?property_id=101"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "New",
+  "detail": "",
+  "id": "834e64fe3d4b",
+  "title": "Fort Kamehameha 33 Housing Units Offsite Removal [No land is included]",
+  "state": "HI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=102"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "Removed",
+  "detail": "No longer listed",
+  "id": "faa3bae284d6",
+  "title": "Former Sausalito Machine Shop",
+  "state": "CA",
+  "url": "https://realestatesales.gov/asset-details/?property_id=69"
+ },
+ {
   "date": "2026-11-27",
   "kind": "Price change",
   "detail": "price: \u2014 \u2192 173000.0",
