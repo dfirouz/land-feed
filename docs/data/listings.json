@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-03T13:23+00:00",
+ "updated": "2026-12-03T22:13+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-03T13:23+00:00"
+   "at": "2026-12-03T22:13+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-03T13:23+00:00"
+   "at": "2026-12-03T22:13+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-03T13:23+00:00"
+   "at": "2026-12-03T22:13+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-03T13:23+00:00",
+   "at": "2026-12-03T22:13+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -29,13 +29,15 @@
     },
     "fl-fdot": {
      "ok": false,
-     "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rowsurplus.fdot.gov/\", waiting until \"domcontentloaded\"\n"
+     "error": "no API key",
+     "chars": 1310,
+     "links": 14
     },
     "fl-turnpike": {
      "ok": false,
      "error": "no API key",
      "chars": 3800,
-     "links": 62
+     "links": 64
     },
     "fl-swfwmd-gis": {
      "ok": false,
@@ -47,7 +49,7 @@
      "ok": false,
      "error": "no API key",
      "chars": 1560,
-     "links": 8
+     "links": 7
     },
     "fl-sfwmd": {
      "ok": false,
