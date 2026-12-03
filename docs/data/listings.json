@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-02T18:13+00:00",
+ "updated": "2026-12-03T13:23+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
-   "count": 12,
-   "at": "2026-12-02T18:13+00:00"
+   "count": 13,
+   "at": "2026-12-03T13:23+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-02T18:13+00:00"
+   "at": "2026-12-03T13:23+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-02T18:13+00:00"
+   "at": "2026-12-03T13:23+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-02T18:13+00:00",
+   "at": "2026-12-03T13:23+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -29,9 +29,7 @@
     },
     "fl-fdot": {
      "ok": false,
-     "error": "no API key",
-     "chars": 12234,
-     "links": 14
+     "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rowsurplus.fdot.gov/\", waiting until \"domcontentloaded\"\n"
     },
     "fl-turnpike": {
      "ok": false,
@@ -49,7 +47,7 @@
      "ok": false,
      "error": "no API key",
      "chars": 1560,
-     "links": 7
+     "links": 8
     },
     "fl-sfwmd": {
      "ok": false,
@@ -66,8 +64,8 @@
     "us-irs": {
      "ok": false,
      "error": "no API key",
-     "chars": 3654,
-     "links": 19
+     "chars": 3441,
+     "links": 17
     },
     "us-treasury-rp": {
      "ok": false,
@@ -122,6 +120,38 @@
  },
  "listings": [
   {
+   "source": "federal_register",
+   "source_id": "2026-24524",
+   "title": "Direct Sale of Public Land for Affordable Housing Purposes in the City of Las Vegas, Nevada",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24524/direct-sale-of-public-land-for-affordable-housing-purposes-in-the-city-of-las-vegas-nevada",
+   "agency": "BLM",
+   "state": "NV",
+   "county": null,
+   "city": null,
+   "acres": 15.0,
+   "price": null,
+   "price_type": null,
+   "sale_type": "Direct (non-competitive)",
+   "stage": "Notice of Realty Action",
+   "sale_date": null,
+   "comment_deadline": "2027-01-19",
+   "published": "2026-12-03",
+   "summary": "The Bureau of Land Management (BLM) proposes to offer a 15.00- acre parcel of public land located in the City of Las Vegas, Nevada, under the authority of section 203 of the Federal Land Policy and Management Act of 1976, as amended (FLPMA); applicable BLM land sale regulations; and the Southern Nevada Public Land Management Act of 1998, as amended (SNPLMA). The BLM intends to conduct a direct sale of the parcel to the City of Las Vegas, a political subdivision of the State of Nevada, at less than the appraised fair market value, for affordable housing purposes, consistent with the SNPLMA and ",
+   "lat": 39.246052294117646,
+   "lon": -117.5587944117647,
+   "loc_precision": "state",
+   "geometry": null,
+   "extra": {},
+   "id": "67f5f7d59edf",
+   "price_per_acre": null,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "BLM notice",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "removed": false
+  },
+  {
    "source": "gsa",
    "source_id": "102",
    "title": "Fort Kamehameha 33 Housing Units Offsite Removal [No land is included]",
@@ -155,7 +185,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -192,7 +222,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -224,7 +254,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -256,7 +286,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -288,7 +318,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -320,7 +350,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -352,7 +382,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -384,7 +414,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -416,7 +446,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -448,7 +478,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -480,7 +510,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -512,7 +542,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -544,7 +574,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -576,7 +606,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -613,7 +643,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -650,7 +680,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -687,7 +717,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -724,7 +754,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -761,7 +791,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -798,7 +828,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -835,7 +865,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -872,7 +902,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -909,7 +939,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -946,7 +976,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -72815,7 +72845,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
@@ -72926,7 +72956,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "removed": false
   },
   {
