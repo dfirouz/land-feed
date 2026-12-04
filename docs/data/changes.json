@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-04",
+  "kind": "Price change",
+  "detail": "price: 1120000.0 \u2192 1160000.0",
+  "id": "a23b711ca571",
+  "title": "Warwick Neck Lighthouse",
+  "state": "RI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=27"
+ },
+ {
   "date": "2026-12-03",
   "kind": "New",
   "detail": "",
