@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-04T19:43+00:00",
+ "updated": "2026-12-05T04:21+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-04T19:43+00:00"
+   "at": "2026-12-05T04:21+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-04T19:43+00:00"
+   "at": "2026-12-05T04:21+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-04T19:43+00:00"
+   "at": "2026-12-05T04:21+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-04T19:43+00:00",
+   "at": "2026-12-05T04:21+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -39,9 +39,7 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "no API key",
-     "chars": 2906,
-     "links": 0
+     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
     },
     "fl-swfwmd": {
      "ok": false,
@@ -148,7 +146,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -185,7 +183,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -222,7 +220,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -254,7 +252,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -286,7 +284,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -318,7 +316,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -350,7 +348,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -363,8 +361,8 @@
    "county": "Emery County",
    "city": null,
    "acres": 157.31,
-   "price": null,
-   "price_type": null,
+   "price": 173000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Notice of Realty Action",
    "sale_date": null,
@@ -377,12 +375,12 @@
    "geometry": null,
    "extra": {},
    "id": "6ab78af8e873",
-   "price_per_acre": null,
+   "price_per_acre": 1099.74,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -395,8 +393,8 @@
    "county": "Converse County",
    "city": null,
    "acres": 800.0,
-   "price": null,
-   "price_type": null,
+   "price": 540000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Notice of Realty Action",
    "sale_date": null,
@@ -409,12 +407,12 @@
    "geometry": null,
    "extra": {},
    "id": "fc7d1fb09d8e",
-   "price_per_acre": null,
+   "price_per_acre": 675.0,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -427,8 +425,8 @@
    "county": "La Paz County",
    "city": null,
    "acres": 640.0,
-   "price": null,
-   "price_type": null,
+   "price": 350000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -441,12 +439,12 @@
    "geometry": null,
    "extra": {},
    "id": "dc9c8204c819",
-   "price_per_acre": null,
+   "price_per_acre": 546.88,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -478,7 +476,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -491,8 +489,8 @@
    "county": null,
    "city": null,
    "acres": 480.0,
-   "price": null,
-   "price_type": null,
+   "price": 50600000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -505,12 +503,12 @@
    "geometry": null,
    "extra": {},
    "id": "f794d405dd62",
-   "price_per_acre": null,
+   "price_per_acre": 105416.67,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -542,7 +540,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -555,8 +553,8 @@
    "county": "Lyon County",
    "city": null,
    "acres": 2062.42,
-   "price": null,
-   "price_type": null,
+   "price": 760000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -569,12 +567,12 @@
    "geometry": null,
    "extra": {},
    "id": "0f8210eac62b",
-   "price_per_acre": null,
+   "price_per_acre": 368.5,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -587,8 +585,8 @@
    "county": "Moffat County",
    "city": null,
    "acres": 2.13,
-   "price": null,
-   "price_type": null,
+   "price": 17000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -601,12 +599,12 @@
    "geometry": null,
    "extra": {},
    "id": "a41e98cc5dcf",
-   "price_per_acre": null,
+   "price_per_acre": 7981.22,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -643,7 +641,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -680,7 +678,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -717,7 +715,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -754,7 +752,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -791,7 +789,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -828,7 +826,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -865,7 +863,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -902,7 +900,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -939,44 +937,44 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
    "source": "gsa",
-   "source_id": "69",
-   "title": "Former Sausalito Machine Shop",
-   "url": "https://realestatesales.gov/asset-details/?property_id=69",
+   "source_id": "43",
+   "title": "West Broad Street Downtown Building",
+   "url": "https://realestatesales.gov/asset-details/?property_id=43",
    "agency": "GSA",
-   "state": "CA",
+   "state": "NJ",
    "county": null,
-   "city": "Sausalito",
-   "acres": 1.71,
+   "city": "Bridgeton",
+   "acres": 0.88,
    "price": null,
    "price_type": null,
-   "sale_type": "Online Auction \u00b7 Industrial",
+   "sale_type": "Online Auction \u00b7 Commercial",
    "stage": "Coming Soon",
    "sale_date": null,
    "comment_deadline": null,
    "published": null,
-   "summary": "Coming Soon! Extraordinary Redevelopment Opportunity in Sausalito, CA! Located at 25 Liberty Ship Way, Sausalito CA, mere yards from Richardson Bay. The Property contains the two-story, 37,800 sq. ft. wooden frame Machine Shop building and a 2,500 sq. ft. metal Butler Building. The parcel is flat and irregular shaped and totals 1.719 +/- acres. Property Highlights IFB and Other Documents Property Highlights Property Type: Mixed Use Square Footage: 37800 Year Built: 1945 Lot Size: 1.71 Asset Type: Industrial Total Buildings: 2 Case Number: 9- CA-0805-AE Listed By Chelsey Battaglia (415) 730-809",
-   "lat": 37.837347,
-   "lon": -122.527482,
+   "summary": "Coming Soon! Unlock value in the heart of downtown Bridgeton! Located at 149 West Broad Street in Bridgeton, New Jersey, the property consists of +/-0.88 acres of land improved with a paved parking area and a one-story, 11,305 gross square foot building supporting a mix of office, administrative and storage uses. This former Social Security Administration building was originally constructed in 1969 and underwent a major expansion in 1980. Although the building is currently occupied by the Social Security Administration, the property will be offered vacant. The building has a concrete block fac",
+   "lat": 39.438613,
+   "lon": -75.260646,
    "loc_precision": "zip",
    "geometry": null,
    "extra": {
-    "address": "25 Liberty Ship Way",
-    "zip": "94965",
-    "property_type": "Industrial",
+    "address": "149 West Broad Street",
+    "zip": "08302",
+    "property_type": "Commercial",
     "auction_window": ""
    },
-   "id": "faa3bae284d6",
+   "id": "74512251bb36",
    "price_per_acre": null,
    "level": "federal",
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -72845,7 +72843,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
@@ -72956,44 +72954,44 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "removed": false
   },
   {
    "source": "gsa",
-   "source_id": "43",
-   "title": "West Broad Street Downtown Building",
-   "url": "https://realestatesales.gov/asset-details/?property_id=43",
+   "source_id": "69",
+   "title": "Former Sausalito Machine Shop",
+   "url": "https://realestatesales.gov/asset-details/?property_id=69",
    "agency": "GSA",
-   "state": "NJ",
+   "state": "CA",
    "county": null,
-   "city": "Bridgeton",
-   "acres": 0.88,
+   "city": "Sausalito",
+   "acres": 1.71,
    "price": null,
    "price_type": null,
-   "sale_type": "Online Auction \u00b7 Commercial",
+   "sale_type": "Online Auction \u00b7 Industrial",
    "stage": "Coming Soon",
    "sale_date": null,
    "comment_deadline": null,
    "published": null,
-   "summary": "Coming Soon! Unlock value in the heart of downtown Bridgeton! Located at 149 West Broad Street in Bridgeton, New Jersey, the property consists of +/-0.88 acres of land improved with a paved parking area and a one-story, 11,305 gross square foot building supporting a mix of office, administrative and storage uses. This former Social Security Administration building was originally constructed in 1969 and underwent a major expansion in 1980. Although the building is currently occupied by the Social Security Administration, the property will be offered vacant. The building has a concrete block fac",
-   "lat": 39.438613,
-   "lon": -75.260646,
+   "summary": "Coming Soon! Extraordinary Redevelopment Opportunity in Sausalito, CA! Located at 25 Liberty Ship Way, Sausalito CA, mere yards from Richardson Bay. The Property contains the two-story, 37,800 sq. ft. wooden frame Machine Shop building and a 2,500 sq. ft. metal Butler Building. The parcel is flat and irregular shaped and totals 1.719 +/- acres. Property Highlights IFB and Other Documents Property Highlights Property Type: Mixed Use Square Footage: 37800 Year Built: 1945 Lot Size: 1.71 Asset Type: Industrial Total Buildings: 2 Case Number: 9- CA-0805-AE Listed By Chelsey Battaglia (415) 730-809",
+   "lat": 37.837347,
+   "lon": -122.527482,
    "loc_precision": "zip",
    "geometry": null,
    "extra": {
-    "address": "149 West Broad Street",
-    "zip": "08302",
-    "property_type": "Commercial",
+    "address": "25 Liberty Ship Way",
+    "zip": "94965",
+    "property_type": "Industrial",
     "auction_window": ""
    },
-   "id": "74512251bb36",
+   "id": "faa3bae284d6",
    "price_per_acre": null,
    "level": "federal",
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-04",
    "removed": true
   },
   {
