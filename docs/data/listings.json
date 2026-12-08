@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-08T00:31+00:00",
+ "updated": "2026-12-08T08:12+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-08T00:31+00:00"
+   "at": "2026-12-08T08:12+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-08T00:31+00:00"
+   "at": "2026-12-08T08:12+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-08T00:31+00:00"
+   "at": "2026-12-08T08:12+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-08T00:31+00:00",
+   "at": "2026-12-08T08:12+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -39,9 +39,7 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "no API key",
-     "chars": 2906,
-     "links": 0
+     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
     },
     "fl-swfwmd": {
      "ok": false,
