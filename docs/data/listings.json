@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-09T07:40+00:00",
+ "updated": "2026-12-10T01:30+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-09T07:40+00:00"
+   "at": "2026-12-10T01:30+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-09T07:40+00:00"
+   "at": "2026-12-10T01:30+00:00"
   },
   "energynet": {
    "ok": true,
-   "count": 2,
-   "at": "2026-12-09T07:40+00:00"
+   "count": 22,
+   "at": "2026-12-10T01:30+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T07:40+00:00",
+   "at": "2026-12-10T01:30+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -41,7 +41,9 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
+     "error": "no API key",
+     "chars": 2906,
+     "links": 0
     },
     "fl-swfwmd": {
      "ok": false,
@@ -120,6 +122,2175 @@
  },
  "listings": [
   {
+   "source": "gsa",
+   "source_id": "104",
+   "title": "Northern Minnesota U.S. Coast Guard Tract",
+   "url": "https://realestatesales.gov/asset-details/?property_id=104",
+   "agency": "GSA",
+   "state": "MN",
+   "county": null,
+   "city": "Baudette",
+   "acres": 238.71,
+   "price": null,
+   "price_type": null,
+   "sale_type": "Online Auction \u00b7 Land/Lots",
+   "stage": "Coming Soon",
+   "sale_date": null,
+   "comment_deadline": null,
+   "published": null,
+   "summary": "Coming Soon! The former Baudette U.S. Coast Guard (USCG) LORAN Site consists of approximately 238.71 acres in northern Minnesota, seven miles south of Canada and eight miles southeast of Baudette, MN. The Baudette area is known for its access to outdoor recreation, including hunting and year round fishing. The property is mostly wooded except for the portions that have been developed. Improvements at the property include an operations building, a small concrete block building, and a storage shed, which total 5,699 square feet. When the site was in use, the operations building contained a trans",
+   "lat": 48.596877,
+   "lon": -94.600709,
+   "loc_precision": "zip",
+   "geometry": null,
+   "extra": {
+    "address": "3074 State Highway 72 SE",
+    "zip": "56623",
+    "property_type": "Land/Lots",
+    "auction_window": ""
+   },
+   "id": "0a95793e118c",
+   "price_per_acre": null,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "GSA",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167899",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106334775",
+   "url": "https://app.efficientmarkets.com/detail/167899",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 5.0,
+   "price": 800000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 19 S., R. 59 E., sec. 3, E1/2NW1/4SW1/4SW1/4.",
+   "lat": 36.324252,
+   "lon": -115.36799599999999,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.36844,
+       36.32499
+      ],
+      [
+       -115.36731,
+       36.32498
+      ],
+      [
+       -115.36733,
+       36.32315
+      ],
+      [
+       -115.36846,
+       36.32315
+      ],
+      [
+       -115.36844,
+       36.32499
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 812000.0
+   },
+   "id": "86c1087101c8",
+   "price_per_acre": 160000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167900",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106334776",
+   "url": "https://app.efficientmarkets.com/detail/167900",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 6.875,
+   "price": 730000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "T. 19 S., R. 59 E., M.D.M., Nevada Sec. 10, E1/2SW1/4NW1/4NW1/4, N1/2NE1/4NW1/4SW1/4NW1/4, and NW1/4NW1/4NE1/4SW1/4NW1/4.",
+   "lat": 36.317838888888886,
+   "lon": -115.36783888888888,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.36862,
+       36.31719
+      ],
+      [
+       -115.3686,
+       36.31764
+      ],
+      [
+       -115.36854,
+       36.31948
+      ],
+      [
+       -115.3674,
+       36.31947
+      ],
+      [
+       -115.36747,
+       36.31763
+      ],
+      [
+       -115.3669,
+       36.31762
+      ],
+      [
+       -115.36692,
+       36.31716
+      ],
+      [
+       -115.36748,
+       36.31717
+      ],
+      [
+       -115.36862,
+       36.31719
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 740950.0
+   },
+   "id": "d1a4baf0a8f1",
+   "price_per_acre": 106181.82,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167887",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106334792",
+   "url": "https://app.efficientmarkets.com/detail/167887",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 25.0,
+   "price": 10400000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 19 S., R. 59 E., sec. 25, E1/2NE1/4NW1/4NE1/4, E1/2SE1/4NW1/4NE1/4, E1/2NE1/4SW1/4NE1/4, and SW1/4NE1/4NE1/4.",
+   "lat": 36.27451571428571,
+   "lon": -115.32000964285714,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.32074,
+       36.27353
+      ],
+      [
+       -115.32074,
+       36.27362
+      ],
+      [
+       -115.32074,
+       36.2737
+      ],
+      [
+       -115.32074,
+       36.27416
+      ],
+      [
+       -115.32075,
+       36.27453
+      ],
+      [
+       -115.32075,
+       36.27537
+      ],
+      [
+       -115.32075,
+       36.27545
+      ],
+      [
+       -115.32075,
+       36.27554
+      ],
+      [
+       -115.32075,
+       36.27581
+      ],
+      [
+       -115.32075,
+       36.27582
+      ],
+      [
+       -115.32075,
+       36.27715
+      ],
+      [
+       -115.32075,
+       36.27729
+      ],
+      [
+       -115.3196,
+       36.2773
+      ],
+      [
+       -115.3196,
+       36.27717
+      ],
+      [
+       -115.3196,
+       36.27555
+      ],
+      [
+       -115.3196,
+       36.27547
+      ],
+      [
+       -115.31846,
+       36.27548
+      ],
+      [
+       -115.31731,
+       36.27549
+      ],
+      [
+       -115.31732,
+       36.27366
+      ],
+      [
+       -115.31846,
+       36.27364
+      ],
+      [
+       -115.3196,
+       36.27363
+      ],
+      [
+       -115.3196,
+       36.27355
+      ],
+      [
+       -115.3196,
+       36.27187
+      ],
+      [
+       -115.3196,
+       36.27179
+      ],
+      [
+       -115.32074,
+       36.27178
+      ],
+      [
+       -115.32074,
+       36.27186
+      ],
+      [
+       -115.32074,
+       36.2727
+      ],
+      [
+       -115.32074,
+       36.27353
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 10556000.0
+   },
+   "id": "710d5b587454",
+   "price_per_acre": 416000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167886",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106334783",
+   "url": "https://app.efficientmarkets.com/detail/167886",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 10.0,
+   "price": 10690000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 19 S., R. 59 E., sec. 36, SW1/4SW1/4NE1/4.",
+   "lat": 36.25657304347826,
+   "lon": -115.32286043478261,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.32183,
+       36.25706
+      ],
+      [
+       -115.32183,
+       36.2568
+      ],
+      [
+       -115.32184,
+       36.25553
+      ],
+      [
+       -115.32184,
+       36.25525
+      ],
+      [
+       -115.32184,
+       36.25521
+      ],
+      [
+       -115.32298,
+       36.2552
+      ],
+      [
+       -115.32399,
+       36.2552
+      ],
+      [
+       -115.32412,
+       36.2552
+      ],
+      [
+       -115.32412,
+       36.25704
+      ],
+      [
+       -115.32401,
+       36.25704
+      ],
+      [
+       -115.32393,
+       36.25704
+      ],
+      [
+       -115.32349,
+       36.25705
+      ],
+      [
+       -115.32335,
+       36.25705
+      ],
+      [
+       -115.32323,
+       36.25705
+      ],
+      [
+       -115.32311,
+       36.25705
+      ],
+      [
+       -115.32299,
+       36.25705
+      ],
+      [
+       -115.32287,
+       36.25705
+      ],
+      [
+       -115.32275,
+       36.25705
+      ],
+      [
+       -115.32264,
+       36.25705
+      ],
+      [
+       -115.32252,
+       36.25705
+      ],
+      [
+       -115.3224,
+       36.25705
+      ],
+      [
+       -115.32228,
+       36.25705
+      ],
+      [
+       -115.32183,
+       36.25706
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 10850350.0
+   },
+   "id": "54425fb3918f",
+   "price_per_acre": 1069000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167888",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106381471",
+   "url": "https://app.efficientmarkets.com/detail/167888",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 4.88,
+   "price": 1850000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 20 S., R. 59 E., sec. 12, lot 4.",
+   "lat": 36.219243750000004,
+   "lon": -115.33012062499999,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.32981,
+       36.22006
+      ],
+      [
+       -115.32955,
+       36.21996
+      ],
+      [
+       -115.32955,
+       36.21966
+      ],
+      [
+       -115.32955,
+       36.21956
+      ],
+      [
+       -115.32954,
+       36.21928
+      ],
+      [
+       -115.32953,
+       36.21853
+      ],
+      [
+       -115.32953,
+       36.21839
+      ],
+      [
+       -115.32968,
+       36.2184
+      ],
+      [
+       -115.32982,
+       36.2184
+      ],
+      [
+       -115.32986,
+       36.2184
+      ],
+      [
+       -115.33021,
+       36.2184
+      ],
+      [
+       -115.33031,
+       36.2184
+      ],
+      [
+       -115.3304,
+       36.2184
+      ],
+      [
+       -115.33043,
+       36.2184
+      ],
+      [
+       -115.33053,
+       36.2184
+      ],
+      [
+       -115.33061,
+       36.2184
+      ],
+      [
+       -115.33064,
+       36.2184
+      ],
+      [
+       -115.33069,
+       36.2184
+      ],
+      [
+       -115.33069,
+       36.21854
+      ],
+      [
+       -115.33069,
+       36.21881
+      ],
+      [
+       -115.3307,
+       36.21921
+      ],
+      [
+       -115.33071,
+       36.22016
+      ],
+      [
+       -115.33062,
+       36.22016
+      ],
+      [
+       -115.33039,
+       36.22016
+      ],
+      [
+       -115.33035,
+       36.22016
+      ],
+      [
+       -115.33004,
+       36.22016
+      ],
+      [
+       -115.33,
+       36.22014
+      ],
+      [
+       -115.32996,
+       36.22012
+      ],
+      [
+       -115.32992,
+       36.22011
+      ],
+      [
+       -115.32989,
+       36.22009
+      ],
+      [
+       -115.32985,
+       36.22008
+      ],
+      [
+       -115.32981,
+       36.22006
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 1877750.0
+   },
+   "id": "245048799e92",
+   "price_per_acre": 379098.36,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167883",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV105860623",
+   "url": "https://app.efficientmarkets.com/detail/167883",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 10.0,
+   "price": 3500000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 19 S., R. 60 E., sec. 31, NE1/4SE1/4SE1/4.",
+   "lat": 36.250932,
+   "lon": -115.29833699999999,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.29745,
+       36.25094
+      ],
+      [
+       -115.29745,
+       36.25002
+      ],
+      [
+       -115.29762,
+       36.25002
+      ],
+      [
+       -115.29854,
+       36.25
+      ],
+      [
+       -115.29964,
+       36.24998
+      ],
+      [
+       -115.29963,
+       36.25184
+      ],
+      [
+       -115.29961,
+       36.25184
+      ],
+      [
+       -115.29853,
+       36.25186
+      ],
+      [
+       -115.29745,
+       36.25188
+      ],
+      [
+       -115.29745,
+       36.25094
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 3552500.0
+   },
+   "id": "c8ae01555016",
+   "price_per_acre": 350000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167889",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106381488",
+   "url": "https://app.efficientmarkets.com/detail/167889",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 2.5,
+   "price": 570000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 20 S., R. 60 E., sec. 5, SE1/4SW1/4SW1/4NE1/4.",
+   "lat": 36.24169666666667,
+   "lon": -115.28656222222223,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.28602,
+       36.24191
+      ],
+      [
+       -115.28601,
+       36.24098
+      ],
+      [
+       -115.28719,
+       36.24097
+      ],
+      [
+       -115.28717,
+       36.2419
+      ],
+      [
+       -115.28702,
+       36.2419
+      ],
+      [
+       -115.28672,
+       36.2419
+      ],
+      [
+       -115.2866,
+       36.2419
+      ],
+      [
+       -115.28631,
+       36.2419
+      ],
+      [
+       -115.28602,
+       36.24191
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 578550.0
+   },
+   "id": "75b9e58ce7d0",
+   "price_per_acre": 228000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167890",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106381489",
+   "url": "https://app.efficientmarkets.com/detail/167890",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 37.5,
+   "price": 13000000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 20 S., R. 60 E., sec. 5, SW1/4NW1/4NE1/4SE1/4, W1/2SW1/4NE1/4SE1/4, NE1/4NW1/4NW1/4SE1/4, W1/2NE1/4NW1/4SE1/4, SE1/4NE1/4NW1/4SE1/4, E1/2SE1/4NW1/4SE1/4, E1/2NE1/4SW1/4SE1/4, NE1/4SE1/4SW1/4SE1/4, W1/2NW1/4SE1/4SE1/4, and NW1/4SW1/4SE1/4SE1/4.",
+   "lat": 36.23813404255319,
+   "lon": -115.28404680851064,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.28489,
+       36.241
+      ],
+      [
+       -115.28489,
+       36.24089
+      ],
+      [
+       -115.28489,
+       36.24049
+      ],
+      [
+       -115.2849,
+       36.24009
+      ],
+      [
+       -115.28441,
+       36.24009
+      ],
+      [
+       -115.28385,
+       36.2401
+      ],
+      [
+       -115.28374,
+       36.2401
+      ],
+      [
+       -115.28365,
+       36.2401
+      ],
+      [
+       -115.28312,
+       36.2401
+      ],
+      [
+       -115.2826,
+       36.24011
+      ],
+      [
+       -115.28259,
+       36.23969
+      ],
+      [
+       -115.28259,
+       36.23928
+      ],
+      [
+       -115.28259,
+       36.2392
+      ],
+      [
+       -115.28259,
+       36.23911
+      ],
+      [
+       -115.28259,
+       36.23869
+      ],
+      [
+       -115.28259,
+       36.23829
+      ],
+      [
+       -115.28259,
+       36.23788
+      ],
+      [
+       -115.28259,
+       36.23746
+      ],
+      [
+       -115.28259,
+       36.23738
+      ],
+      [
+       -115.28259,
+       36.2373
+      ],
+      [
+       -115.28259,
+       36.23675
+      ],
+      [
+       -115.28259,
+       36.23643
+      ],
+      [
+       -115.28259,
+       36.23625
+      ],
+      [
+       -115.28259,
+       36.23556
+      ],
+      [
+       -115.28259,
+       36.23522
+      ],
+      [
+       -115.28259,
+       36.23489
+      ],
+      [
+       -115.28258,
+       36.23465
+      ],
+      [
+       -115.28309,
+       36.23465
+      ],
+      [
+       -115.28374,
+       36.23465
+      ],
+      [
+       -115.2849,
+       36.23464
+      ],
+      [
+       -115.2849,
+       36.2351
+      ],
+      [
+       -115.2849,
+       36.23547
+      ],
+      [
+       -115.2849,
+       36.23555
+      ],
+      [
+       -115.2849,
+       36.236
+      ],
+      [
+       -115.2849,
+       36.23646
+      ],
+      [
+       -115.2849,
+       36.23728
+      ],
+      [
+       -115.2849,
+       36.23737
+      ],
+      [
+       -115.2849,
+       36.23745
+      ],
+      [
+       -115.28489,
+       36.23827
+      ],
+      [
+       -115.28489,
+       36.23918
+      ],
+      [
+       -115.28604,
+       36.23917
+      ],
+      [
+       -115.28602,
+       36.24008
+      ],
+      [
+       -115.28719,
+       36.24007
+      ],
+      [
+       -115.28719,
+       36.24086
+      ],
+      [
+       -115.28719,
+       36.24097
+      ],
+      [
+       -115.28601,
+       36.24098
+      ],
+      [
+       -115.28489,
+       36.241
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 13195000.0
+   },
+   "id": "f3d62a1048d2",
+   "price_per_acre": 346666.67,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167901",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106334777",
+   "url": "https://app.efficientmarkets.com/detail/167901",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 7.5,
+   "price": 3035000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 22 S., R. 60 E., sec. 13, S1/2NE1/4NE1/4NW1/4, and NW1/4SE1/4NE1/4NW1/4.",
+   "lat": 36.040665714285716,
+   "lon": -115.21791571428572,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.21677,
+       36.04049
+      ],
+      [
+       -115.21685,
+       36.04049
+      ],
+      [
+       -115.2169,
+       36.04049
+      ],
+      [
+       -115.21788,
+       36.04047
+      ],
+      [
+       -115.21788,
+       36.04039
+      ],
+      [
+       -115.21788,
+       36.03957
+      ],
+      [
+       -115.21851,
+       36.03956
+      ],
+      [
+       -115.2189,
+       36.03955
+      ],
+      [
+       -115.219,
+       36.03955
+      ],
+      [
+       -115.219,
+       36.03996
+      ],
+      [
+       -115.219,
+       36.04092
+      ],
+      [
+       -115.21899,
+       36.04105
+      ],
+      [
+       -115.21899,
+       36.04135
+      ],
+      [
+       -115.21889,
+       36.04135
+      ],
+      [
+       -115.21821,
+       36.04137
+      ],
+      [
+       -115.21788,
+       36.04137
+      ],
+      [
+       -115.21749,
+       36.04138
+      ],
+      [
+       -115.2169,
+       36.04139
+      ],
+      [
+       -115.21677,
+       36.0414
+      ],
+      [
+       -115.21677,
+       36.04139
+      ],
+      [
+       -115.21677,
+       36.04049
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 3080525.0
+   },
+   "id": "c4222aac9343",
+   "price_per_acre": 404666.67,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167891",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106740767",
+   "url": "https://app.efficientmarkets.com/detail/167891",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 2.5,
+   "price": 1060000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 22 S., R. 60 E., sec. 14, SW1/4SW1/4SW1/4SE1/4.",
+   "lat": 36.02771666666667,
+   "lon": -115.23387444444444,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.23347,
+       36.02743
+      ],
+      [
+       -115.23347,
+       36.02739
+      ],
+      [
+       -115.23347,
+       36.02729
+      ],
+      [
+       -115.23457,
+       36.02723
+      ],
+      [
+       -115.23457,
+       36.02814
+      ],
+      [
+       -115.23444,
+       36.02815
+      ],
+      [
+       -115.23395,
+       36.02818
+      ],
+      [
+       -115.23346,
+       36.02821
+      ],
+      [
+       -115.23347,
+       36.02743
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 1075900.0
+   },
+   "id": "10fb79bc1185",
+   "price_per_acre": 424000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167892",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106740769",
+   "url": "https://app.efficientmarkets.com/detail/167892",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 1.25,
+   "price": 525000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 22 S., R. 61 E., sec. 30, W1/2SE1/4SE1/4SW1/4NE1/4.",
+   "lat": 36.006555,
+   "lon": -115.195055,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.19485,
+       36.00627
+      ],
+      [
+       -115.19484,
+       36.00616
+      ],
+      [
+       -115.19487,
+       36.00616
+      ],
+      [
+       -115.19541,
+       36.00615
+      ],
+      [
+       -115.19541,
+       36.00626
+      ],
+      [
+       -115.19542,
+       36.00707
+      ],
+      [
+       -115.19516,
+       36.00707
+      ],
+      [
+       -115.19489,
+       36.00707
+      ],
+      [
+       -115.19485,
+       36.00707
+      ],
+      [
+       -115.19485,
+       36.00627
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 532875.0
+   },
+   "id": "78bc272698a5",
+   "price_per_acre": 420000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167884",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106380173",
+   "url": "https://app.efficientmarkets.com/detail/167884",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 2.01,
+   "price": 965000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 23 S., R. 61 E., sec. 8, lot 2.",
+   "lat": 35.956444999999995,
+   "lon": -115.17284333333333,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.17239,
+       35.95683
+      ],
+      [
+       -115.17238,
+       35.9559
+      ],
+      [
+       -115.17343,
+       35.95591
+      ],
+      [
+       -115.17329,
+       35.95637
+      ],
+      [
+       -115.17318,
+       35.95683
+      ],
+      [
+       -115.17239,
+       35.95683
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 979475.0
+   },
+   "id": "c544837c15a9",
+   "price_per_acre": 480099.5,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "169076",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106380168",
+   "url": "https://app.efficientmarkets.com/detail/169076",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 5.0,
+   "price": null,
+   "price_type": null,
+   "sale_type": "Online auction",
+   "stage": "Withdrawn by Gov Agency",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "T. 23 S., R. 61 E., M.D.M., Nevada Sec. 9, S1/2NE1/4NW1/4NE1/4.",
+   "lat": 35.968678,
+   "lon": -115.16046200000001,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.16135,
+       35.96829
+      ],
+      [
+       -115.16136,
+       35.9692
+      ],
+      [
+       -115.15913,
+       35.96926
+      ],
+      [
+       -115.15912,
+       35.96835
+      ],
+      [
+       -115.16135,
+       35.96829
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 0.0
+   },
+   "id": "d76bc9618cf1",
+   "price_per_acre": null,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167898",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106380171",
+   "url": "https://app.efficientmarkets.com/detail/167898",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 8.75,
+   "price": 1395000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 23 S., R. 61 E., sec. 9, S1/2SW1/4NW1/4NE1/4, NW1/4NW1/4SW1/4NE1/4, and W1/2SW1/4NW1/4SW1/4NE1/4.",
+   "lat": 35.966175,
+   "lon": -115.16279250000001,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.16133,
+       35.96737
+      ],
+      [
+       -115.1613,
+       35.96643
+      ],
+      [
+       -115.1625,
+       35.9664
+      ],
+      [
+       -115.16249,
+       35.96551
+      ],
+      [
+       -115.16311,
+       35.9655
+      ],
+      [
+       -115.16309,
+       35.96455
+      ],
+      [
+       -115.16355,
+       35.96455
+      ],
+      [
+       -115.16356,
+       35.96524
+      ],
+      [
+       -115.16356,
+       35.96547
+      ],
+      [
+       -115.16356,
+       35.96588
+      ],
+      [
+       -115.16356,
+       35.96615
+      ],
+      [
+       -115.16357,
+       35.96639
+      ],
+      [
+       -115.16357,
+       35.96731
+      ],
+      [
+       -115.16249,
+       35.96733
+      ],
+      [
+       -115.16211,
+       35.96735
+      ],
+      [
+       -115.16133,
+       35.96737
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 1415925.0
+   },
+   "id": "1e95eb2c5de0",
+   "price_per_acre": 159428.57,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167897",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106380175",
+   "url": "https://app.efficientmarkets.com/detail/167897",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 9.375,
+   "price": 2850000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 23 S., R. 61 E., sec. 10, SW1/4SW1/4NW1/4NW1/4SW1/4, S1/2SE1/4SW1/4NW1/4NW1/4SW1/4, N1/2SW1/4NW1/4SW1/4, SW1/4NE1/4SE1/4NW1/4SW1/4, S1/2SE1/4NE1/4SE1/4NW1/4SW1/4, and NW1/4SE1/4NW1/4SW1/4.",
+   "lat": 35.96043431372549,
+   "lon": -115.15247156862746,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.15459,
+       35.96154
+      ],
+      [
+       -115.15388,
+       35.96153
+      ],
+      [
+       -115.15389,
+       35.96131
+      ],
+      [
+       -115.15339,
+       35.9613
+      ],
+      [
+       -115.15339,
+       35.96115
+      ],
+      [
+       -115.15241,
+       35.96112
+      ],
+      [
+       -115.15132,
+       35.96109
+      ],
+      [
+       -115.15135,
+       35.96064
+      ],
+      [
+       -115.15078,
+       35.96061
+      ],
+      [
+       -115.15078,
+       35.96038
+      ],
+      [
+       -115.1502,
+       35.96036
+      ],
+      [
+       -115.1502,
+       35.96015
+      ],
+      [
+       -115.15031,
+       35.96015
+      ],
+      [
+       -115.15033,
+       35.96015
+      ],
+      [
+       -115.15036,
+       35.96015
+      ],
+      [
+       -115.15056,
+       35.96016
+      ],
+      [
+       -115.15063,
+       35.96016
+      ],
+      [
+       -115.15083,
+       35.96017
+      ],
+      [
+       -115.1509,
+       35.96017
+      ],
+      [
+       -115.1511,
+       35.96018
+      ],
+      [
+       -115.15117,
+       35.96018
+      ],
+      [
+       -115.1513,
+       35.96018
+      ],
+      [
+       -115.15137,
+       35.96019
+      ],
+      [
+       -115.15144,
+       35.96019
+      ],
+      [
+       -115.15164,
+       35.9602
+      ],
+      [
+       -115.15171,
+       35.9602
+      ],
+      [
+       -115.15191,
+       35.9602
+      ],
+      [
+       -115.15224,
+       35.96022
+      ],
+      [
+       -115.1523,
+       35.96022
+      ],
+      [
+       -115.15241,
+       35.96022
+      ],
+      [
+       -115.15244,
+       35.96022
+      ],
+      [
+       -115.15251,
+       35.96022
+      ],
+      [
+       -115.15271,
+       35.96023
+      ],
+      [
+       -115.15278,
+       35.96023
+      ],
+      [
+       -115.15298,
+       35.96024
+      ],
+      [
+       -115.15305,
+       35.96024
+      ],
+      [
+       -115.15325,
+       35.96025
+      ],
+      [
+       -115.15332,
+       35.96025
+      ],
+      [
+       -115.15352,
+       35.96026
+      ],
+      [
+       -115.15359,
+       35.96026
+      ],
+      [
+       -115.15379,
+       35.96027
+      ],
+      [
+       -115.15386,
+       35.96027
+      ],
+      [
+       -115.15406,
+       35.96028
+      ],
+      [
+       -115.15413,
+       35.96028
+      ],
+      [
+       -115.15433,
+       35.96028
+      ],
+      [
+       -115.15436,
+       35.96029
+      ],
+      [
+       -115.15442,
+       35.96029
+      ],
+      [
+       -115.15444,
+       35.96029
+      ],
+      [
+       -115.15461,
+       35.96029
+      ],
+      [
+       -115.15462,
+       35.9612
+      ],
+      [
+       -115.15459,
+       35.96154
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 2892750.0
+   },
+   "id": "0c6511a551e8",
+   "price_per_acre": 304000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167885",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106380214",
+   "url": "https://app.efficientmarkets.com/detail/167885",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 12.5,
+   "price": 3530000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 23 S., R. 61 E., sec. 15, NW1/4NE1/4NW1/4SE1/4, and NW1/4NW1/4SE1/4.",
+   "lat": 35.947525,
+   "lon": -115.14375500000001,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -115.14578,
+       35.94646
+      ],
+      [
+       -115.14576,
+       35.94837
+      ],
+      [
+       -115.14255,
+       35.9484
+      ],
+      [
+       -115.14255,
+       35.94831
+      ],
+      [
+       -115.14255,
+       35.94815
+      ],
+      [
+       -115.14255,
+       35.94814
+      ],
+      [
+       -115.14256,
+       35.94725
+      ],
+      [
+       -115.14373,
+       35.94727
+      ],
+      [
+       -115.14374,
+       35.94644
+      ],
+      [
+       -115.14578,
+       35.94646
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 3582950.0
+   },
+   "id": "6e9750ff18a2",
+   "price_per_acre": 282400.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167893",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106740768",
+   "url": "https://app.efficientmarkets.com/detail/167893",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 30.0,
+   "price": 10200000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 22 S., R. 63 E., sec. 9, NW1/4NW1/4SE1/4, W1/2SW1/4NW1/4SE1/4, W1/2NW1/4SW1/4SE1/4, and SW1/4SW1/4SE1/4.",
+   "lat": 36.045377,
+   "lon": -114.948199,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -114.94754,
+       36.04896
+      ],
+      [
+       -114.94752,
+       36.04714
+      ],
+      [
+       -114.94867,
+       36.04714
+      ],
+      [
+       -114.94867,
+       36.04351
+      ],
+      [
+       -114.94753,
+       36.04352
+      ],
+      [
+       -114.94753,
+       36.04218
+      ],
+      [
+       -114.94754,
+       36.04171
+      ],
+      [
+       -114.94973,
+       36.0417
+      ],
+      [
+       -114.94972,
+       36.04895
+      ],
+      [
+       -114.94754,
+       36.04896
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 10353000.0
+   },
+   "id": "56fca4650a3c",
+   "price_per_acre": 340000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167894",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106740777",
+   "url": "https://app.efficientmarkets.com/detail/167894",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 5.0,
+   "price": 1200000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 22 S., R. 63 E., sec. 9, W1/2SE1/4NW1/4SE1/4.",
+   "lat": 36.045935,
+   "lon": -114.94697166666667,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -114.94752,
+       36.04532
+      ],
+      [
+       -114.94752,
+       36.04714
+      ],
+      [
+       -114.94641,
+       36.04715
+      ],
+      [
+       -114.94643,
+       36.04536
+      ],
+      [
+       -114.94643,
+       36.04532
+      ],
+      [
+       -114.94752,
+       36.04532
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 1218000.0
+   },
+   "id": "13a20e29d8d8",
+   "price_per_acre": 240000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167895",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106740778",
+   "url": "https://app.efficientmarkets.com/detail/167895",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 5.0,
+   "price": 1700000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 22 S., R. 63 E., sec. 9, E1/2SE1/4SW1/4SE1/4.",
+   "lat": 36.042795999999996,
+   "lon": -114.94575,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -114.9453,
+       36.04352
+      ],
+      [
+       -114.94531,
+       36.04171
+      ],
+      [
+       -114.94642,
+       36.04171
+      ],
+      [
+       -114.94642,
+       36.04352
+      ],
+      [
+       -114.9453,
+       36.04352
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 1725500.0
+   },
+   "id": "ede1bb161d48",
+   "price_per_acre": 340000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "167896",
+   "title": "BLM Nevada SNPLMA - Parcel NVNV106740779",
+   "url": "https://app.efficientmarkets.com/detail/167896",
+   "agency": "BLM",
+   "state": "NV",
+   "county": "Clark County",
+   "city": null,
+   "acres": 10.0,
+   "price": 3200000.0,
+   "price_type": "Starting bid",
+   "sale_type": "Online auction",
+   "stage": "Listed",
+   "sale_date": "2027-02-10",
+   "comment_deadline": null,
+   "published": "2026-11-24",
+   "summary": "M.D.M., Nevada T. 22 S., R. 63 E., sec. 9, NW1/4SE1/4SE1/4.",
+   "lat": 36.04472,
+   "lon": -114.94399,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -114.94305,
+       36.04532
+      ],
+      [
+       -114.94307,
+       36.04352
+      ],
+      [
+       -114.9453,
+       36.04352
+      ],
+      [
+       -114.9453,
+       36.04532
+      ],
+      [
+       -114.94417,
+       36.04532
+      ],
+      [
+       -114.94305,
+       36.04532
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Federal Land Sale | BLM Nevada 40th SNPLMA Land Sale, February 9-10, 2027",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7632",
+    "current_bid": null,
+    "total_cost_at_start": 3248000.0
+   },
+   "id": "477bd8b0b264",
+   "price_per_acre": 320000.0,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "removed": false
+  },
+  {
    "source": "federal_register",
    "source_id": "2026-24524",
    "title": "Direct Sale of Public Land for Affordable Housing Purposes in the City of Las Vegas, Nevada",
@@ -148,7 +2319,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -185,7 +2356,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -222,7 +2393,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -254,7 +2425,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -286,7 +2457,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -318,7 +2489,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -350,7 +2521,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -382,7 +2553,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -398,7 +2569,7 @@
    "price": 540000.0,
    "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
-   "stage": "Notice of Realty Action",
+   "stage": "Older notice (check status)",
    "sale_date": null,
    "comment_deadline": "2026-05-28",
    "published": "2026-04-13",
@@ -414,7 +2585,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -446,7 +2617,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -478,7 +2649,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -510,7 +2681,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -542,7 +2713,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -574,7 +2745,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -606,7 +2777,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -643,7 +2814,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -680,7 +2851,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -717,7 +2888,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -754,7 +2925,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -791,7 +2962,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -828,7 +2999,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -865,7 +3036,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -902,7 +3073,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -939,44 +3110,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
-   "removed": false
-  },
-  {
-   "source": "gsa",
-   "source_id": "43",
-   "title": "West Broad Street Downtown Building",
-   "url": "https://realestatesales.gov/asset-details/?property_id=43",
-   "agency": "GSA",
-   "state": "NJ",
-   "county": null,
-   "city": "Bridgeton",
-   "acres": 0.88,
-   "price": null,
-   "price_type": null,
-   "sale_type": "Online Auction \u00b7 Commercial",
-   "stage": "Coming Soon",
-   "sale_date": null,
-   "comment_deadline": null,
-   "published": null,
-   "summary": "Coming Soon! Unlock value in the heart of downtown Bridgeton! Located at 149 West Broad Street in Bridgeton, New Jersey, the property consists of +/-0.88 acres of land improved with a paved parking area and a one-story, 11,305 gross square foot building supporting a mix of office, administrative and storage uses. This former Social Security Administration building was originally constructed in 1969 and underwent a major expansion in 1980. Although the building is currently occupied by the Social Security Administration, the property will be offered vacant. The building has a concrete block fac",
-   "lat": 39.438613,
-   "lon": -75.260646,
-   "loc_precision": "zip",
-   "geometry": null,
-   "extra": {
-    "address": "149 West Broad Street",
-    "zip": "08302",
-    "property_type": "Commercial",
-    "auction_window": ""
-   },
-   "id": "74512251bb36",
-   "price_per_acre": null,
-   "level": "federal",
-   "category": "surplus",
-   "source_name": "GSA",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -72845,7 +74979,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
   },
   {
@@ -72956,8 +75090,45 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "removed": false
+  },
+  {
+   "source": "gsa",
+   "source_id": "43",
+   "title": "West Broad Street Downtown Building",
+   "url": "https://realestatesales.gov/asset-details/?property_id=43",
+   "agency": "GSA",
+   "state": "NJ",
+   "county": null,
+   "city": "Bridgeton",
+   "acres": 0.88,
+   "price": null,
+   "price_type": null,
+   "sale_type": "Online Auction \u00b7 Commercial",
+   "stage": "Coming Soon",
+   "sale_date": null,
+   "comment_deadline": null,
+   "published": null,
+   "summary": "Coming Soon! Unlock value in the heart of downtown Bridgeton! Located at 149 West Broad Street in Bridgeton, New Jersey, the property consists of +/-0.88 acres of land improved with a paved parking area and a one-story, 11,305 gross square foot building supporting a mix of office, administrative and storage uses. This former Social Security Administration building was originally constructed in 1969 and underwent a major expansion in 1980. Although the building is currently occupied by the Social Security Administration, the property will be offered vacant. The building has a concrete block fac",
+   "lat": 39.438613,
+   "lon": -75.260646,
+   "loc_precision": "zip",
+   "geometry": null,
+   "extra": {
+    "address": "149 West Broad Street",
+    "zip": "08302",
+    "property_type": "Commercial",
+    "auction_window": ""
+   },
+   "id": "74512251bb36",
+   "price_per_acre": null,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "GSA",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-09",
+   "removed": true
   },
   {
    "source": "gsa",
