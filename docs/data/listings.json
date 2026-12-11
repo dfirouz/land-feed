@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-10T11:17+00:00",
+ "updated": "2026-12-11T04:24+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-10T11:17+00:00"
+   "at": "2026-12-11T04:24+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-10T11:17+00:00"
+   "at": "2026-12-11T04:24+00:00"
   },
   "energynet": {
    "ok": true,
-   "count": 22,
-   "at": "2026-12-10T11:17+00:00"
+   "count": 21,
+   "at": "2026-12-11T04:24+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-10T11:17+00:00",
+   "at": "2026-12-11T04:24+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -41,15 +41,13 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "no API key",
-     "chars": 2906,
-     "links": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www25.swfwmd.state.fl.us', port=443): Max retries exceeded with url: /arcgis11/rest/services/prjSurplus/DistrictLandForSale/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson (Caused by ConnectTimeoutError(<HTTPSConnection(h"
     },
     "fl-swfwmd": {
      "ok": false,
      "error": "no API key",
      "chars": 1560,
-     "links": 7
+     "links": 8
     },
     "fl-sfwmd": {
      "ok": false,
@@ -66,8 +64,8 @@
     "us-irs": {
      "ok": false,
      "error": "no API key",
-     "chars": 5030,
-     "links": 22
+     "chars": 4594,
+     "links": 20
     },
     "us-treasury-rp": {
      "ok": false,
@@ -84,8 +82,8 @@
     "az-adot": {
      "ok": false,
      "error": "no API key",
-     "chars": 7845,
-     "links": 32
+     "chars": 241,
+     "links": 2
     },
     "ca-caltrans": {
      "ok": false,
@@ -96,14 +94,14 @@
     "mn-dnr": {
      "ok": false,
      "error": "no API key",
-     "chars": 4670,
-     "links": 27
+     "chars": 261,
+     "links": 2
     },
     "mi-dnr": {
      "ok": false,
      "error": "no API key",
-     "chars": 3171,
-     "links": 15
+     "chars": 214,
+     "links": 0
     },
     "ok-odot": {
      "ok": false,
@@ -114,8 +112,8 @@
     "ia-dot": {
      "ok": false,
      "error": "no API key",
-     "chars": 2282,
-     "links": 7
+     "chars": 749,
+     "links": 1
     }
    }
   }
@@ -155,7 +153,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -218,7 +216,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -297,7 +295,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -452,7 +450,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -587,7 +585,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -758,7 +756,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -841,7 +839,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -920,7 +918,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1151,7 +1149,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1278,7 +1276,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1357,7 +1355,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1440,7 +1438,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1507,7 +1505,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1570,7 +1568,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1677,7 +1675,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -1924,7 +1922,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2007,7 +2005,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2090,7 +2088,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2157,7 +2155,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2220,7 +2218,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2287,7 +2285,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2319,7 +2317,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2356,7 +2354,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2393,7 +2391,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2425,7 +2423,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2457,7 +2455,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2489,7 +2487,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2521,7 +2519,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2534,8 +2532,8 @@
    "county": "Emery County",
    "city": null,
    "acres": 157.31,
-   "price": null,
-   "price_type": null,
+   "price": 173000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Notice of Realty Action",
    "sale_date": null,
@@ -2548,12 +2546,12 @@
    "geometry": null,
    "extra": {},
    "id": "6ab78af8e873",
-   "price_per_acre": null,
+   "price_per_acre": 1099.74,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2566,8 +2564,8 @@
    "county": "Converse County",
    "city": null,
    "acres": 800.0,
-   "price": null,
-   "price_type": null,
+   "price": 540000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2580,12 +2578,12 @@
    "geometry": null,
    "extra": {},
    "id": "fc7d1fb09d8e",
-   "price_per_acre": null,
+   "price_per_acre": 675.0,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2598,8 +2596,8 @@
    "county": "La Paz County",
    "city": null,
    "acres": 640.0,
-   "price": null,
-   "price_type": null,
+   "price": 350000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2612,12 +2610,12 @@
    "geometry": null,
    "extra": {},
    "id": "dc9c8204c819",
-   "price_per_acre": null,
+   "price_per_acre": 546.88,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2649,7 +2647,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2662,8 +2660,8 @@
    "county": null,
    "city": null,
    "acres": 480.0,
-   "price": null,
-   "price_type": null,
+   "price": 50600000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2676,12 +2674,12 @@
    "geometry": null,
    "extra": {},
    "id": "f794d405dd62",
-   "price_per_acre": null,
+   "price_per_acre": 105416.67,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2713,7 +2711,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2726,8 +2724,8 @@
    "county": "Lyon County",
    "city": null,
    "acres": 2062.42,
-   "price": null,
-   "price_type": null,
+   "price": 760000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2740,12 +2738,12 @@
    "geometry": null,
    "extra": {},
    "id": "0f8210eac62b",
-   "price_per_acre": null,
+   "price_per_acre": 368.5,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2758,8 +2756,8 @@
    "county": "Moffat County",
    "city": null,
    "acres": 2.13,
-   "price": null,
-   "price_type": null,
+   "price": 17000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2772,12 +2770,12 @@
    "geometry": null,
    "extra": {},
    "id": "a41e98cc5dcf",
-   "price_per_acre": null,
+   "price_per_acre": 7981.22,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2814,7 +2812,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2851,7 +2849,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2888,7 +2886,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2925,7 +2923,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2962,7 +2960,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -2999,7 +2997,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -3036,7 +3034,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -3073,7 +3071,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -3110,7 +3108,118 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "removed": false
+  },
+  {
+   "source": "energynet",
+   "source_id": "168930",
+   "title": "Sheridan Trust Land RFP",
+   "url": "https://app.efficientmarkets.com/detail/168930",
+   "agency": "Wyoming Office of State Lands and Investments",
+   "state": "WY",
+   "county": "Sheridan County",
+   "city": null,
+   "acres": 1.7,
+   "price": null,
+   "price_type": null,
+   "sale_type": "Request for proposal",
+   "stage": "Open for bidding",
+   "sale_date": "2026-12-16",
+   "comment_deadline": null,
+   "published": "2026-11-02",
+   "summary": "Tracts A and B, Holly Ponds Planned Unit Development Unit No. 9, as shown on the official plat thereof recorded in Drawer H, Plat Number 59, in the Office of the Sheridan County Clerk of Sheridan County, Wyoming (also known as a part of the SWSE, Section 21, Township 56 North, Range 84 West of the 6th Prime Meridian, Sheridan County, Wyoming)",
+   "lat": 44.807407647058824,
+   "lon": -106.98010294117647,
+   "loc_precision": "parcel",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -106.98059,
+       44.80698
+      ],
+      [
+       -106.98064,
+       44.80705
+      ],
+      [
+       -106.98073,
+       44.8072
+      ],
+      [
+       -106.98094,
+       44.80713
+      ],
+      [
+       -106.98106,
+       44.80731
+      ],
+      [
+       -106.98021,
+       44.80773
+      ],
+      [
+       -106.97983,
+       44.80791
+      ],
+      [
+       -106.97982,
+       44.80798
+      ],
+      [
+       -106.9796,
+       44.80797
+      ],
+      [
+       -106.97927,
+       44.80754
+      ],
+      [
+       -106.97938,
+       44.80751
+      ],
+      [
+       -106.97948,
+       44.80747
+      ],
+      [
+       -106.97958,
+       44.80744
+      ],
+      [
+       -106.97983,
+       44.80733
+      ],
+      [
+       -106.98,
+       44.80725
+      ],
+      [
+       -106.9802,
+       44.80715
+      ],
+      [
+       -106.98059,
+       44.80698
+      ]
+     ]
+    ]
+   },
+   "extra": {
+    "sale_group": "Land Development Request for Proposal | Wyoming Office of State Lands, December 15, 2026",
+    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7633",
+    "current_bid": null,
+    "total_cost_at_start": 0.0
+   },
+   "id": "b16c61f9caaa",
+   "price_per_acre": null,
+   "level": "state",
+   "category": "surplus",
+   "source_name": "EfficientMarkets",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "removed": false
   },
   {
@@ -74980,118 +75089,7 @@
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-10",
-   "removed": false
-  },
-  {
-   "source": "energynet",
-   "source_id": "168930",
-   "title": "Sheridan Trust Land RFP",
-   "url": "https://app.efficientmarkets.com/detail/168930",
-   "agency": "Wyoming Office of State Lands and Investments",
-   "state": "WY",
-   "county": "Sheridan County",
-   "city": null,
-   "acres": 1.7,
-   "price": null,
-   "price_type": null,
-   "sale_type": "Request for proposal",
-   "stage": "Open for bidding",
-   "sale_date": "2026-12-16",
-   "comment_deadline": null,
-   "published": "2026-11-02",
-   "summary": "Tracts A and B, Holly Ponds Planned Unit Development Unit No. 9, as shown on the official plat thereof recorded in Drawer H, Plat Number 59, in the Office of the Sheridan County Clerk of Sheridan County, Wyoming (also known as a part of the SWSE, Section 21, Township 56 North, Range 84 West of the 6th Prime Meridian, Sheridan County, Wyoming)",
-   "lat": 44.807407647058824,
-   "lon": -106.98010294117647,
-   "loc_precision": "parcel",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -106.98059,
-       44.80698
-      ],
-      [
-       -106.98064,
-       44.80705
-      ],
-      [
-       -106.98073,
-       44.8072
-      ],
-      [
-       -106.98094,
-       44.80713
-      ],
-      [
-       -106.98106,
-       44.80731
-      ],
-      [
-       -106.98021,
-       44.80773
-      ],
-      [
-       -106.97983,
-       44.80791
-      ],
-      [
-       -106.97982,
-       44.80798
-      ],
-      [
-       -106.9796,
-       44.80797
-      ],
-      [
-       -106.97927,
-       44.80754
-      ],
-      [
-       -106.97938,
-       44.80751
-      ],
-      [
-       -106.97948,
-       44.80747
-      ],
-      [
-       -106.97958,
-       44.80744
-      ],
-      [
-       -106.97983,
-       44.80733
-      ],
-      [
-       -106.98,
-       44.80725
-      ],
-      [
-       -106.9802,
-       44.80715
-      ],
-      [
-       -106.98059,
-       44.80698
-      ]
-     ]
-    ]
-   },
-   "extra": {
-    "sale_group": "Land Development Request for Proposal | Wyoming Office of State Lands, December 15, 2026",
-    "sale_group_url": "https://app.efficientmarkets.com/salegroup/7633",
-    "current_bid": null,
-    "total_cost_at_start": 0.0
-   },
-   "id": "b16c61f9caaa",
-   "price_per_acre": null,
-   "level": "state",
-   "category": "surplus",
-   "source_name": "EfficientMarkets",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10",
-   "removed": false
+   "removed": true
   },
   {
    "source": "gsa",
