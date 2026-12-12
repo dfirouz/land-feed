@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-12",
+  "kind": "Price change",
+  "detail": "price: 1160000.0 \u2192 1340000.0",
+  "id": "a23b711ca571",
+  "title": "Warwick Neck Lighthouse",
+  "state": "RI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=27"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "Price change",
+  "detail": "price: 2750000.0 \u2192 6150000.0",
+  "id": "cfe6e071af51",
+  "title": "1270 Acres of Platte County Missouri Farmland",
+  "state": "MO",
+  "url": "https://realestatesales.gov/asset-details/?property_id=101"
+ },
+ {
   "date": "2026-12-11",
   "kind": "Price change",
   "detail": "price: \u2014 \u2192 173000.0",
