@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-15",
+  "kind": "Price change",
+  "detail": "price: 1340000.0 \u2192 1470000.0",
+  "id": "a23b711ca571",
+  "title": "CLOSING TODAY",
+  "state": "RI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=27"
+ },
+ {
   "date": "2026-12-14",
   "kind": "Price change",
   "detail": "price: \u2014 \u2192 173000.0",
