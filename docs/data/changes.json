@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-16",
+  "kind": "Price change",
+  "detail": "price: 1470000.0 \u2192 1620000.0; sale_date: 2026-12-15 \u2192 2026-12-16",
+  "id": "a23b711ca571",
+  "title": "CLOSING TODAY",
+  "state": "RI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=27"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Removed",
+  "detail": "No longer listed",
+  "id": "b16c61f9caaa",
+  "title": "Sheridan Trust Land RFP",
+  "state": "WY",
+  "url": "https://app.efficientmarkets.com/detail/168930"
+ },
+ {
   "date": "2026-12-15",
   "kind": "Price change",
   "detail": "price: 1340000.0 \u2192 1470000.0",
