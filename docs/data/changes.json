@@ -2,6 +2,51 @@
  {
   "date": "2026-12-16",
   "kind": "Price change",
+  "detail": "price: 1620000.0 \u2192 1700000.0; sale_date: 2026-12-16 \u2192 2026-12-17",
+  "id": "a23b711ca571",
+  "title": "CLOSING TODAY",
+  "state": "RI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=27"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Price change",
+  "detail": "price: \u2014 \u2192 3000000.0",
+  "id": "94d71dae41c5",
+  "title": "Starting Bid",
+  "state": "MA",
+  "url": "https://realestatesales.gov/asset-details/?property_id=79"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "New",
+  "detail": "",
+  "id": "9ac63a7583a3",
+  "title": "2035 N Goodman",
+  "state": "NY",
+  "url": "https://realestatesales.gov/asset-details/?property_id=105"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Removed",
+  "detail": "No longer listed",
+  "id": "60f409962d62",
+  "title": "CLOSING TODAY",
+  "state": "VT",
+  "url": "https://realestatesales.gov/asset-details/?property_id=70"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Removed",
+  "detail": "No longer listed",
+  "id": "21d05b3dc52e",
+  "title": "Salt Lake City Warehouse",
+  "state": "UT",
+  "url": "https://realestatesales.gov/asset-details/?property_id=74"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "Price change",
   "detail": "price: \u2014 \u2192 173000.0",
   "id": "6ab78af8e873",
   "title": "Notice of Realty Action: Direct Sale of Public Land in Emery County, Utah",
