@@ -2,6 +2,15 @@
  {
   "date": "2026-12-17",
   "kind": "Price change",
+  "detail": "price: 1700000.0 \u2192 1740000.0; sale_date: 2026-12-17 \u2192 2026-12-18",
+  "id": "a23b711ca571",
+  "title": "CLOSING TODAY",
+  "state": "RI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=27"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "Price change",
   "detail": "price: \u2014 \u2192 173000.0",
   "id": "6ab78af8e873",
   "title": "Notice of Realty Action: Direct Sale of Public Land in Emery County, Utah",
