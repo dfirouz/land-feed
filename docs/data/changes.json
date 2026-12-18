@@ -2,6 +2,24 @@
  {
   "date": "2026-12-18",
   "kind": "Price change",
+  "detail": "price: 7080000.0 \u2192 7560000.0",
+  "id": "cfe6e071af51",
+  "title": "1270 Acres of Platte County Missouri Farmland",
+  "state": "MO",
+  "url": "https://realestatesales.gov/asset-details/?property_id=101"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "Removed",
+  "detail": "No longer listed",
+  "id": "a23b711ca571",
+  "title": "CLOSING TODAY",
+  "state": "RI",
+  "url": "https://realestatesales.gov/asset-details/?property_id=27"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "Price change",
   "detail": "price: 6150000.0 \u2192 7080000.0",
   "id": "cfe6e071af51",
   "title": "1270 Acres of Platte County Missouri Farmland",
