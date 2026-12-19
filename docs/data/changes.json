@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-19",
+  "kind": "Price change",
+  "detail": "price: 7560000.0 \u2192 7770000.0",
+  "id": "cfe6e071af51",
+  "title": "1270 Acres of Platte County Missouri Farmland",
+  "state": "MO",
+  "url": "https://realestatesales.gov/asset-details/?property_id=101"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "Removed",
+  "detail": "No longer listed",
+  "id": "21d05b3dc52e",
+  "title": "Salt Lake City Warehouse",
+  "state": "UT",
+  "url": "https://realestatesales.gov/asset-details/?property_id=74"
+ },
+ {
   "date": "2026-12-18",
   "kind": "Price change",
   "detail": "price: 7080000.0 \u2192 7560000.0",

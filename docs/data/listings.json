@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18T16:46+00:00",
+ "updated": "2026-12-19T02:08+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-18T16:46+00:00"
+   "at": "2026-12-19T02:08+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-18T16:46+00:00"
+   "at": "2026-12-19T02:08+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T16:46+00:00"
+   "at": "2026-12-19T02:08+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-18T16:46+00:00",
+   "at": "2026-12-19T02:08+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -66,8 +66,8 @@
     "us-irs": {
      "ok": false,
      "error": "no API key",
-     "chars": 5469,
-     "links": 24
+     "chars": 5250,
+     "links": 23
     },
     "us-treasury-rp": {
      "ok": false,
@@ -155,7 +155,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -192,7 +192,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -255,7 +255,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -334,7 +334,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -489,7 +489,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -624,7 +624,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -795,7 +795,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -878,7 +878,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -957,7 +957,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1188,7 +1188,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1315,7 +1315,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1394,7 +1394,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1477,7 +1477,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1544,7 +1544,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1607,7 +1607,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1714,7 +1714,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -1961,7 +1961,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2044,7 +2044,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2127,7 +2127,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2194,7 +2194,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2257,7 +2257,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2324,7 +2324,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2356,7 +2356,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2393,7 +2393,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2430,7 +2430,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2462,7 +2462,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2494,7 +2494,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2526,7 +2526,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2558,7 +2558,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2590,7 +2590,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2622,7 +2622,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2654,7 +2654,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2686,7 +2686,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2718,7 +2718,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2750,7 +2750,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2782,7 +2782,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2814,7 +2814,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2827,7 +2827,7 @@
    "county": null,
    "city": "Platte City",
    "acres": 1270.07,
-   "price": 7560000.0,
+   "price": 7770000.0,
    "price_type": "Current bid",
    "sale_type": "Online Auction \u00b7 Land/Lots",
    "stage": "Now Bidding",
@@ -2846,12 +2846,12 @@
     "auction_window": "Auction Open Nov 18 10:00 AM - Dec 21, 2026 2:00 PM CST"
    },
    "id": "cfe6e071af51",
-   "price_per_acre": 5952.43,
+   "price_per_acre": 6117.77,
    "level": "federal",
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2888,7 +2888,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2925,7 +2925,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2962,7 +2962,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -2999,7 +2999,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -3036,7 +3036,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -3073,7 +3073,44 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
+   "removed": false
+  },
+  {
+   "source": "gsa",
+   "source_id": "69",
+   "title": "Former Sausalito Machine Shop",
+   "url": "https://realestatesales.gov/asset-details/?property_id=69",
+   "agency": "GSA",
+   "state": "CA",
+   "county": null,
+   "city": "Sausalito",
+   "acres": 1.71,
+   "price": null,
+   "price_type": null,
+   "sale_type": "Online Auction \u00b7 Industrial",
+   "stage": "Coming Soon",
+   "sale_date": null,
+   "comment_deadline": null,
+   "published": null,
+   "summary": "Coming Soon! Extraordinary Redevelopment Opportunity in Sausalito, CA! Located at 25 Liberty Ship Way, Sausalito CA, mere yards from Richardson Bay. The Property contains the two-story, 37,800 sq. ft. wooden frame Machine Shop building and a 2,500 sq. ft. metal Butler Building. The parcel is flat and irregular shaped and totals 1.719 +/- acres. Property Highlights IFB and Other Documents Property Highlights Property Type: Mixed Use Square Footage: 37800 Year Built: 1945 Lot Size: 1.71 Asset Type: Industrial Total Buildings: 2 Case Number: 9- CA-0805-AE Listed By Chelsey Battaglia (415) 730-809",
+   "lat": 37.837347,
+   "lon": -122.527482,
+   "loc_precision": "zip",
+   "geometry": null,
+   "extra": {
+    "address": "25 Liberty Ship Way",
+    "zip": "94965",
+    "property_type": "Industrial",
+    "auction_window": ""
+   },
+   "id": "faa3bae284d6",
+   "price_per_acre": null,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "GSA",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-19",
    "removed": false
   },
   {
@@ -3111,7 +3148,7 @@
    "source_name": "GSA",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-18",
-   "removed": false
+   "removed": true
   },
   {
    "source": "gsa",
@@ -75202,43 +75239,6 @@
    "source_name": "GSA",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-09",
-   "removed": true
-  },
-  {
-   "source": "gsa",
-   "source_id": "69",
-   "title": "Former Sausalito Machine Shop",
-   "url": "https://realestatesales.gov/asset-details/?property_id=69",
-   "agency": "GSA",
-   "state": "CA",
-   "county": null,
-   "city": "Sausalito",
-   "acres": 1.71,
-   "price": null,
-   "price_type": null,
-   "sale_type": "Online Auction \u00b7 Industrial",
-   "stage": "Coming Soon",
-   "sale_date": null,
-   "comment_deadline": null,
-   "published": null,
-   "summary": "Coming Soon! Extraordinary Redevelopment Opportunity in Sausalito, CA! Located at 25 Liberty Ship Way, Sausalito CA, mere yards from Richardson Bay. The Property contains the two-story, 37,800 sq. ft. wooden frame Machine Shop building and a 2,500 sq. ft. metal Butler Building. The parcel is flat and irregular shaped and totals 1.719 +/- acres. Property Highlights IFB and Other Documents Property Highlights Property Type: Mixed Use Square Footage: 37800 Year Built: 1945 Lot Size: 1.71 Asset Type: Industrial Total Buildings: 2 Case Number: 9- CA-0805-AE Listed By Chelsey Battaglia (415) 730-809",
-   "lat": 37.837347,
-   "lon": -122.527482,
-   "loc_precision": "zip",
-   "geometry": null,
-   "extra": {
-    "address": "25 Liberty Ship Way",
-    "zip": "94965",
-    "property_type": "Industrial",
-    "auction_window": ""
-   },
-   "id": "faa3bae284d6",
-   "price_per_acre": null,
-   "level": "federal",
-   "category": "surplus",
-   "source_name": "GSA",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04",
    "removed": true
   },
   {
