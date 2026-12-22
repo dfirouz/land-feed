@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-22T03:56+00:00",
+ "updated": "2026-12-22T17:58+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-22T03:56+00:00"
+   "at": "2026-12-22T17:58+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-22T03:56+00:00"
+   "at": "2026-12-22T17:58+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T03:56+00:00"
+   "at": "2026-12-22T17:58+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-22T03:56+00:00",
+   "at": "2026-12-22T17:58+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -41,7 +41,9 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
+     "error": "no API key",
+     "chars": 2906,
+     "links": 0
     },
     "fl-swfwmd": {
      "ok": false,
@@ -2825,11 +2827,11 @@
    "county": null,
    "city": "Platte City",
    "acres": 1270.07,
-   "price": 7830000.0,
+   "price": 7890000.0,
    "price_type": "Current bid",
-   "sale_type": "Online Auction \u00b7 Land/Lot",
+   "sale_type": "Online Auction \u00b7 Land/Lots",
    "stage": null,
-   "sale_date": "2026-12-22",
+   "sale_date": "2026-12-23",
    "comment_deadline": null,
    "published": null,
    "summary": "Open House #2: December 16th, 2026 at 10:00 am to 2:00 pm. Access will be at the northern entrance off of Highway 92. Everyone accessing the site will need to present the Liability Release Form located in the IFB and Other Documents to the BOP representative conducting the Open House. Prime Platte County Land Opportunity: 1,270.07 Acres of Endless Potential Uncover an extraordinary acquisition opportunity in northwest Missouri: approximately 1,270.07 acres of rich, prime bottomland nestled along the eastern bank of the Missouri River. Offering over two miles of magnificent river frontage and l",
@@ -2840,11 +2842,11 @@
    "extra": {
     "address": "State Route 92",
     "zip": "64079",
-    "property_type": "Land/Lot",
-    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 22, 2026 12:35 PM CST"
+    "property_type": "Land/Lots",
+    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 23, 2026 8:32 AM CST"
    },
    "id": "cfe6e071af51",
-   "price_per_acre": 6165.01,
+   "price_per_acre": 6212.26,
    "level": "federal",
    "category": "surplus",
    "source_name": "GSA",
