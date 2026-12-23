@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-22T17:58+00:00",
+ "updated": "2026-12-23T03:19+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-22T17:58+00:00"
+   "at": "2026-12-23T03:19+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-22T17:58+00:00"
+   "at": "2026-12-23T03:19+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T17:58+00:00"
+   "at": "2026-12-23T03:19+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-22T17:58+00:00",
+   "at": "2026-12-23T03:19+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -41,9 +41,7 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "no API key",
-     "chars": 2906,
-     "links": 0
+     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
     },
     "fl-swfwmd": {
      "ok": false,
@@ -155,7 +153,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -192,7 +190,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -255,7 +253,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -334,7 +332,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -489,7 +487,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -624,7 +622,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -795,7 +793,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -878,7 +876,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -957,7 +955,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1188,7 +1186,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1315,7 +1313,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1394,7 +1392,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1477,7 +1475,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1544,7 +1542,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1607,7 +1605,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1714,7 +1712,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -1961,7 +1959,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2044,7 +2042,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2127,7 +2125,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2194,7 +2192,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2257,7 +2255,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2324,7 +2322,7 @@
    "category": "surplus",
    "source_name": "EfficientMarkets",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2356,7 +2354,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2393,7 +2391,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2430,7 +2428,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2462,7 +2460,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2494,7 +2492,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2526,7 +2524,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2558,7 +2556,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2590,7 +2588,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2622,7 +2620,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2654,7 +2652,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2686,7 +2684,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2718,7 +2716,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2750,7 +2748,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2782,7 +2780,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2814,7 +2812,7 @@
    "category": "surplus",
    "source_name": "BLM notice",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2827,7 +2825,7 @@
    "county": null,
    "city": "Platte City",
    "acres": 1270.07,
-   "price": 7890000.0,
+   "price": 7980000.0,
    "price_type": "Current bid",
    "sale_type": "Online Auction \u00b7 Land/Lots",
    "stage": null,
@@ -2843,15 +2841,15 @@
     "address": "State Route 92",
     "zip": "64079",
     "property_type": "Land/Lots",
-    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 23, 2026 8:32 AM CST"
+    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 23, 2026 8:58 PM CST"
    },
    "id": "cfe6e071af51",
-   "price_per_acre": 6212.26,
+   "price_per_acre": 6283.12,
    "level": "federal",
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2888,7 +2886,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2925,7 +2923,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2962,7 +2960,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -2999,7 +2997,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -3036,7 +3034,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -3073,7 +3071,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
@@ -3110,7 +3108,7 @@
    "category": "surplus",
    "source_name": "GSA",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "removed": false
   },
   {
