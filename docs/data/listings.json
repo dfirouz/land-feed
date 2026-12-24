@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-24T03:15+00:00",
+ "updated": "2026-12-24T17:44+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-24T03:15+00:00"
+   "at": "2026-12-24T17:44+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-24T03:15+00:00"
+   "at": "2026-12-24T17:44+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-24T03:15+00:00"
+   "at": "2026-12-24T17:44+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-24T03:15+00:00",
+   "at": "2026-12-24T17:44+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -41,7 +41,9 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
+     "error": "no API key",
+     "chars": 2906,
+     "links": 0
     },
     "fl-swfwmd": {
      "ok": false,
@@ -87,9 +89,7 @@
     },
     "ca-caltrans": {
      "ok": false,
-     "error": "no API key",
-     "chars": 2071,
-     "links": 31
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='dot.ca.gov', port=443): Max retries exceeded with url: /programs/right-of-way/excess-lands-properties-for-sale (Caused by ConnectTimeoutError(<HTTPSConnection(host='dot.ca.gov', port=443) at 0x7f9dc5638aa0>, 'Connection to dot.ca.gov timed out. (connect time"
     },
     "mn-dnr": {
      "ok": false,
