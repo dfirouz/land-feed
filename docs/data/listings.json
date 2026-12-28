@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-28T02:51+00:00",
+ "updated": "2026-12-28T21:29+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-28T02:51+00:00"
+   "at": "2026-12-28T21:29+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-28T02:51+00:00"
+   "at": "2026-12-28T21:29+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T02:51+00:00"
+   "at": "2026-12-28T21:29+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-28T02:51+00:00",
+   "at": "2026-12-28T21:29+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -66,8 +66,8 @@
     "us-irs": {
      "ok": false,
      "error": "no API key",
-     "chars": 5250,
-     "links": 23
+     "chars": 5905,
+     "links": 26
     },
     "us-treasury-rp": {
      "ok": false,
@@ -78,8 +78,8 @@
     "az-asld": {
      "ok": false,
      "error": "no API key",
-     "chars": 245,
-     "links": 2
+     "chars": 47,
+     "links": 1
     },
     "az-adot": {
      "ok": false,
@@ -90,8 +90,8 @@
     "ca-caltrans": {
      "ok": false,
      "error": "no API key",
-     "chars": 2071,
-     "links": 31
+     "chars": 3278,
+     "links": 37
     },
     "mn-dnr": {
      "ok": false,
@@ -2571,8 +2571,8 @@
    "county": "Emery County",
    "city": null,
    "acres": 157.31,
-   "price": null,
-   "price_type": null,
+   "price": 173000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2585,7 +2585,7 @@
    "geometry": null,
    "extra": {},
    "id": "6ab78af8e873",
-   "price_per_acre": null,
+   "price_per_acre": 1099.74,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
@@ -2603,8 +2603,8 @@
    "county": "Converse County",
    "city": null,
    "acres": 800.0,
-   "price": null,
-   "price_type": null,
+   "price": 540000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2617,7 +2617,7 @@
    "geometry": null,
    "extra": {},
    "id": "fc7d1fb09d8e",
-   "price_per_acre": null,
+   "price_per_acre": 675.0,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
@@ -2635,8 +2635,8 @@
    "county": "La Paz County",
    "city": null,
    "acres": 640.0,
-   "price": null,
-   "price_type": null,
+   "price": 350000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2649,7 +2649,7 @@
    "geometry": null,
    "extra": {},
    "id": "dc9c8204c819",
-   "price_per_acre": null,
+   "price_per_acre": 546.88,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
@@ -2699,8 +2699,8 @@
    "county": null,
    "city": null,
    "acres": 480.0,
-   "price": null,
-   "price_type": null,
+   "price": 50600000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2713,7 +2713,7 @@
    "geometry": null,
    "extra": {},
    "id": "f794d405dd62",
-   "price_per_acre": null,
+   "price_per_acre": 105416.67,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
@@ -2763,8 +2763,8 @@
    "county": "Lyon County",
    "city": null,
    "acres": 2062.42,
-   "price": null,
-   "price_type": null,
+   "price": 760000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2777,7 +2777,7 @@
    "geometry": null,
    "extra": {},
    "id": "0f8210eac62b",
-   "price_per_acre": null,
+   "price_per_acre": 368.5,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
@@ -2795,8 +2795,8 @@
    "county": "Moffat County",
    "city": null,
    "acres": 2.13,
-   "price": null,
-   "price_type": null,
+   "price": 17000.0,
+   "price_type": "FMV / minimum bid",
    "sale_type": "Direct (non-competitive)",
    "stage": "Older notice (check status)",
    "sale_date": null,
@@ -2809,7 +2809,7 @@
    "geometry": null,
    "extra": {},
    "id": "a41e98cc5dcf",
-   "price_per_acre": null,
+   "price_per_acre": 7981.22,
    "level": "federal",
    "category": "surplus",
    "source_name": "BLM notice",
@@ -2827,9 +2827,9 @@
    "county": null,
    "city": "Platte City",
    "acres": 1270.07,
-   "price": 8370000.0,
+   "price": 9000000.0,
    "price_type": "Current bid",
-   "sale_type": "Online Auction \u00b7 Land/Lot",
+   "sale_type": "Online Auction \u00b7 Land/Lots",
    "stage": null,
    "sale_date": "2026-12-28",
    "comment_deadline": null,
@@ -2842,11 +2842,11 @@
    "extra": {
     "address": "State Route 92",
     "zip": "64079",
-    "property_type": "Land/Lot",
-    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 28, 2026 12:00 PM CST"
+    "property_type": "Land/Lots",
+    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 28, 2026 4:58 PM CST"
    },
    "id": "cfe6e071af51",
-   "price_per_acre": 6590.19,
+   "price_per_acre": 7086.22,
    "level": "federal",
    "category": "surplus",
    "source_name": "GSA",
