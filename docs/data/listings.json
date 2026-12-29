@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-29T04:39+00:00",
+ "updated": "2026-12-29T18:50+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-29T04:39+00:00"
+   "at": "2026-12-29T18:50+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-29T04:39+00:00"
+   "at": "2026-12-29T18:50+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T04:39+00:00"
+   "at": "2026-12-29T18:50+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-29T04:39+00:00",
+   "at": "2026-12-29T18:50+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -41,7 +41,9 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
+     "error": "no API key",
+     "chars": 2906,
+     "links": 0
     },
     "fl-swfwmd": {
      "ok": false,
@@ -2825,7 +2827,7 @@
    "county": null,
    "city": "Platte City",
    "acres": 1270.07,
-   "price": 9060000.0,
+   "price": 9660000.0,
    "price_type": "Current bid",
    "sale_type": "Online Auction \u00b7 Land/Lots",
    "stage": null,
@@ -2841,10 +2843,10 @@
     "address": "State Route 92",
     "zip": "64079",
     "property_type": "Land/Lots",
-    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 29, 2026 9:59 AM CST"
+    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 29, 2026 1:18 PM CST"
    },
    "id": "cfe6e071af51",
-   "price_per_acre": 7133.47,
+   "price_per_acre": 7605.88,
    "level": "federal",
    "category": "surplus",
    "source_name": "GSA",
