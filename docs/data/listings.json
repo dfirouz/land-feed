@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-30T03:31+00:00",
+ "updated": "2026-12-30T18:26+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-30T03:31+00:00"
+   "at": "2026-12-30T18:26+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-30T03:31+00:00"
+   "at": "2026-12-30T18:26+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T03:31+00:00"
+   "at": "2026-12-30T18:26+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-30T03:31+00:00",
+   "at": "2026-12-30T18:26+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -41,13 +41,15 @@
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
+     "error": "no API key",
+     "chars": 2906,
+     "links": 0
     },
     "fl-swfwmd": {
      "ok": false,
      "error": "no API key",
      "chars": 1560,
-     "links": 7
+     "links": 8
     },
     "fl-sfwmd": {
      "ok": false,
@@ -82,8 +84,8 @@
     "az-adot": {
      "ok": false,
      "error": "no API key",
-     "chars": 7433,
-     "links": 32
+     "chars": 7755,
+     "links": 36
     },
     "ca-caltrans": {
      "ok": false,
@@ -112,8 +114,8 @@
     "ia-dot": {
      "ok": false,
      "error": "no API key",
-     "chars": 2282,
-     "links": 7
+     "chars": 245,
+     "links": 2
     }
    }
   }
@@ -2817,43 +2819,6 @@
   },
   {
    "source": "gsa",
-   "source_id": "101",
-   "title": "CLOSING TODAY",
-   "url": "https://realestatesales.gov/asset-details/?property_id=101",
-   "agency": "GSA",
-   "state": "MO",
-   "county": null,
-   "city": "Platte City",
-   "acres": 1270.07,
-   "price": 9780000.0,
-   "price_type": "Current bid",
-   "sale_type": "Online Auction \u00b7 Land/Lot",
-   "stage": null,
-   "sale_date": "2026-12-30",
-   "comment_deadline": null,
-   "published": null,
-   "summary": "Auction Close: The Bid Inactivity Period has been reduced from 2 hours to 1 hour. Any bid placed will reset the countdown clock to 1 hours. If a bid extends the auction past 5:00 pm CST, the close time will extend to 10:00 am CST the next business day. If 1 hours passes with no bids, the auction will close. Prime Platte County Land Opportunity: 1,270.07 Acres of Endless Potential Uncover an extraordinary acquisition opportunity in northwest Missouri: approximately 1,270.07 acres of rich, prime bottomland nestled along the eastern bank of the Missouri River. Offering over two miles of magnifice",
-   "lat": 39.3638,
-   "lon": -94.793302,
-   "loc_precision": "zip",
-   "geometry": null,
-   "extra": {
-    "address": "State Route 92",
-    "zip": "64079",
-    "property_type": "Land/Lot",
-    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 30, 2026 10:00 AM CST"
-   },
-   "id": "cfe6e071af51",
-   "price_per_acre": 7700.36,
-   "level": "federal",
-   "category": "surplus",
-   "source_name": "GSA",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-30",
-   "removed": false
-  },
-  {
-   "source": "gsa",
    "source_id": "76",
    "title": "1365 E Hightower Trail",
    "url": "https://realestatesales.gov/asset-details/?property_id=76",
@@ -3110,6 +3075,80 @@
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-30",
    "removed": false
+  },
+  {
+   "source": "gsa",
+   "source_id": "43",
+   "title": "West Broad Street Downtown Building",
+   "url": "https://realestatesales.gov/asset-details/?property_id=43",
+   "agency": "GSA",
+   "state": "NJ",
+   "county": null,
+   "city": "Bridgeton",
+   "acres": 0.88,
+   "price": null,
+   "price_type": null,
+   "sale_type": "Online Auction \u00b7 Commercial",
+   "stage": "Coming Soon",
+   "sale_date": null,
+   "comment_deadline": null,
+   "published": null,
+   "summary": "Coming Soon! Unlock value in the heart of downtown Bridgeton! Located at 149 West Broad Street in Bridgeton, New Jersey, the property consists of +/-0.88 acres of land improved with a paved parking area and a one-story, 11,305 gross square foot building supporting a mix of office, administrative and storage uses. This former Social Security Administration building was originally constructed in 1969 and underwent a major expansion in 1980. Although the building is currently occupied by the Social Security Administration, the property will be offered vacant. The building has a concrete block fac",
+   "lat": 39.438613,
+   "lon": -75.260646,
+   "loc_precision": "zip",
+   "geometry": null,
+   "extra": {
+    "address": "149 West Broad Street",
+    "zip": "08302",
+    "property_type": "Commercial",
+    "auction_window": ""
+   },
+   "id": "74512251bb36",
+   "price_per_acre": null,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "GSA",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-30",
+   "removed": false
+  },
+  {
+   "source": "gsa",
+   "source_id": "101",
+   "title": "CLOSING TODAY",
+   "url": "https://realestatesales.gov/asset-details/?property_id=101",
+   "agency": "GSA",
+   "state": "MO",
+   "county": null,
+   "city": "Platte City",
+   "acres": 1270.07,
+   "price": 9780000.0,
+   "price_type": "Current bid",
+   "sale_type": "Online Auction \u00b7 Land/Lot",
+   "stage": null,
+   "sale_date": "2026-12-30",
+   "comment_deadline": null,
+   "published": null,
+   "summary": "Auction Close: The Bid Inactivity Period has been reduced from 2 hours to 1 hour. Any bid placed will reset the countdown clock to 1 hours. If a bid extends the auction past 5:00 pm CST, the close time will extend to 10:00 am CST the next business day. If 1 hours passes with no bids, the auction will close. Prime Platte County Land Opportunity: 1,270.07 Acres of Endless Potential Uncover an extraordinary acquisition opportunity in northwest Missouri: approximately 1,270.07 acres of rich, prime bottomland nestled along the eastern bank of the Missouri River. Offering over two miles of magnifice",
+   "lat": 39.3638,
+   "lon": -94.793302,
+   "loc_precision": "zip",
+   "geometry": null,
+   "extra": {
+    "address": "State Route 92",
+    "zip": "64079",
+    "property_type": "Land/Lot",
+    "auction_window": "Auction Open Nov 18 10:00 AM - Dec 30, 2026 10:00 AM CST"
+   },
+   "id": "cfe6e071af51",
+   "price_per_acre": 7700.36,
+   "level": "federal",
+   "category": "surplus",
+   "source_name": "GSA",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-30",
+   "removed": true
   },
   {
    "source": "gsa",
@@ -75200,43 +75239,6 @@
    "source_name": "EfficientMarkets",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-10",
-   "removed": true
-  },
-  {
-   "source": "gsa",
-   "source_id": "43",
-   "title": "West Broad Street Downtown Building",
-   "url": "https://realestatesales.gov/asset-details/?property_id=43",
-   "agency": "GSA",
-   "state": "NJ",
-   "county": null,
-   "city": "Bridgeton",
-   "acres": 0.88,
-   "price": null,
-   "price_type": null,
-   "sale_type": "Online Auction \u00b7 Commercial",
-   "stage": "Coming Soon",
-   "sale_date": null,
-   "comment_deadline": null,
-   "published": null,
-   "summary": "Coming Soon! Unlock value in the heart of downtown Bridgeton! Located at 149 West Broad Street in Bridgeton, New Jersey, the property consists of +/-0.88 acres of land improved with a paved parking area and a one-story, 11,305 gross square foot building supporting a mix of office, administrative and storage uses. This former Social Security Administration building was originally constructed in 1969 and underwent a major expansion in 1980. Although the building is currently occupied by the Social Security Administration, the property will be offered vacant. The building has a concrete block fac",
-   "lat": 39.438613,
-   "lon": -75.260646,
-   "loc_precision": "zip",
-   "geometry": null,
-   "extra": {
-    "address": "149 West Broad Street",
-    "zip": "08302",
-    "property_type": "Commercial",
-    "auction_window": ""
-   },
-   "id": "74512251bb36",
-   "price_per_acre": null,
-   "level": "federal",
-   "category": "surplus",
-   "source_name": "GSA",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
    "removed": true
   },
   {
