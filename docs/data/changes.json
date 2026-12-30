@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-30",
+  "kind": "Price change",
+  "detail": "price: 9660000.0 \u2192 9780000.0; sale_date: 2026-12-29 \u2192 2026-12-30",
+  "id": "cfe6e071af51",
+  "title": "CLOSING TODAY",
+  "state": "MO",
+  "url": "https://realestatesales.gov/asset-details/?property_id=101"
+ },
+ {
   "date": "2026-12-29",
   "kind": "Price change",
   "detail": "price: 9060000.0 \u2192 9660000.0",
