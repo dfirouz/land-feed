@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31T03:42+00:00",
+ "updated": "2026-12-31T18:44+00:00",
  "sources": {
   "federal_register": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-31T03:42+00:00"
+   "at": "2026-12-31T18:44+00:00"
   },
   "gsa": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-31T03:42+00:00"
+   "at": "2026-12-31T18:44+00:00"
   },
   "energynet": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-31T03:42+00:00"
+   "at": "2026-12-31T18:44+00:00"
   },
   "agencies": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-31T03:42+00:00",
+   "at": "2026-12-31T18:44+00:00",
    "agencies": {
     "fl-dep": {
      "ok": false,
@@ -36,18 +36,20 @@
     "fl-turnpike": {
      "ok": false,
      "error": "no API key",
-     "chars": 3772,
+     "chars": 3800,
      "links": 62
     },
     "fl-swfwmd-gis": {
      "ok": false,
-     "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
+     "error": "no API key",
+     "chars": 2906,
+     "links": 0
     },
     "fl-swfwmd": {
      "ok": false,
      "error": "no API key",
      "chars": 1560,
-     "links": 8
+     "links": 7
     },
     "fl-sfwmd": {
      "ok": false,
@@ -112,8 +114,8 @@
     "ia-dot": {
      "ok": false,
      "error": "no API key",
-     "chars": 245,
-     "links": 2
+     "chars": 2283,
+     "links": 7
     }
    }
   }
